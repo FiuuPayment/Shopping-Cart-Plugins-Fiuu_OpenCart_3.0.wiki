@@ -1,6 +1,6 @@
 # Installation
 
-1. Download from [Release/Specific version](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_OpenCart_3.0/tags) or clone this repository. Copy all the file and paste it at your opencart root directory.  
+1. Download from [Release/Specific version](https://github.com/FiuuPayment/Shopping-Cart-Plugins-Fiuu_OpenCart_3.0#version-branch). Copy all the file and paste it at your opencart root directory.  
 `<OpenCart_DIR>/admin/*`  
 `<OpenCart_DIR>/catalog/*`
 
